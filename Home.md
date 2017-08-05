@@ -1,4 +1,4 @@
-Welcome to the Employee Manager wiki!
+Welcome to the Manager for ServiceNow!
 
 Employee Manager is an application build on top of the ServiceNow platform and allows small businesses to manage their most important asset; their staff. Keep track of employee information, salary history, benefit information, un/paid time off and more!<br/><br/>
 Feel free to clone it to your ServiceNow instance and modify it to your company needs.

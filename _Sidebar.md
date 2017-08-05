@@ -1,3 +1,4 @@
+### Employee Manager
 <strong> Main<br/>
 <strong> [Employees](https://github.com/laurensbrand/Employee-Manager/wiki/Employees)<br/>
 <strong> [Performance Review](https://github.com/laurensbrand/Employee-Manager/wiki/Performance-Review)<br/>

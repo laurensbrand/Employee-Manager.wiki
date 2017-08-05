@@ -1,9 +1,10 @@
-<strong> Main  
+<strong> Main<br/>
 <strong> [Employees](https://github.com/laurensbrand/Employee-Manager/wiki/Employees)<br/>
 <strong> [Performance Review](https://github.com/laurensbrand/Employee-Manager/wiki/Performance-Review)<br/>
 <strong> [Leave Request](https://github.com/laurensbrand/Employee-Manager/wiki/Leave-Request)<br/>
-
-<strong> Administration
+<br/>
+<br/>
+<strong> Administration<br/>
 <strong> [Job Functions](https://github.com/laurensbrand/Employee-Manager/wiki/Job-Functions)<br/>
 <strong> [Benefit Plans](https://github.com/laurensbrand/Employee-Manager/wiki/Benefit-Plans)<br/>
 <strong> [Salary Ranges](https://github.com/laurensbrand/Employee-Manager/wiki/Salary-Ranges)<br/>

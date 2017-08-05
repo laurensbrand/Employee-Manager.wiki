@@ -1,7 +1,7 @@
 ### Employee Manager
 <strong> [Home](https://github.com/laurensbrand/Employee-Manager/wiki)<br/>
 
-<strong> Main
+<strong> Main<br/>
 <strong> [Employees](https://github.com/laurensbrand/Employee-Manager/wiki/Employees)<br/>
 <strong> [Performance Review](https://github.com/laurensbrand/Employee-Manager/wiki/Performance-Review)<br/>
 <strong> [Leave Request](https://github.com/laurensbrand/Employee-Manager/wiki/Leave-Request)<br/>

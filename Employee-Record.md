@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/laurensbrand/Employee-Manager-Images/master/Screenshot%201.png)
